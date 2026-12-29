@@ -12,5 +12,3 @@
 - [Forge](https://projects.aisignaldrift.com/forge/) · [Source](https://github.com/Signal-Drifts/Forge)
 - [The Fireside Model](https://projects.aisignaldrift.com/fireside-model/) · [Source](https://github.com/Signal-Drifts/Fireside-Model)
 - [Credit card fraud detection](https://projects.aisignaldrift.com/fraud-detection/) · [Source](https://github.com/Signal-Drifts/fraud-detection-ml)
-- [Can Tibo Capture Grok Bot?](https://projects.aisignaldrift.com/great-potato-chase/) · [Source](https://github.com/Signal-Drifts/great-potato-chase)
-- [Cross-company petition](https://projects.aisignaldrift.com/petition/) · [Source](https://github.com/Signal-Drifts/petition)
